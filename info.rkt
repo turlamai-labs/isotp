@@ -1,5 +1,7 @@
 #lang info
 
+(define name "isotp")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `isotp/` subdirectory.
 ;; `collection 'multi` is the standard declaration for this layout.
