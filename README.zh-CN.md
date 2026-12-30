@@ -23,7 +23,7 @@ raco pkg install isotp
 
 ## 用法
 
-先运行无需 CAN 硬件的单帧编解码往返示例。多帧传输还需要调用方驱动总线循环、单调时钟和流控；完整过程见[真实状态机回环测试](isotp/test/isotp-test.rkt)及 Scribble 的 `start-tx`、`rx-frame` API。
+先运行无需 CAN 硬件的单帧编解码往返示例。多帧传输还需要调用方驱动总线循环、单调时钟和流控；完整过程见[真实状态机回环测试](isotp-test/isotp-test.rkt)及 Scribble 的 `start-tx`、`rx-frame` API。
 
 ```racket
 #lang racket/base
@@ -47,7 +47,7 @@ raco pkg install isotp
 (isotp-tx-id cfg #t)  ; => #x18db33f1
 ```
 
-完整 API（含帧编解码器与两个状态机）见[文档](isotp/scribblings/isotp.scrbl)（或 `raco docs isotp`）。
+完整 API（含帧编解码器与两个状态机）见[文档](isotp-doc/scribblings/isotp.scrbl)（或 `raco docs isotp`）。
 
 ## 格式说明
 
@@ -62,7 +62,7 @@ raco pkg install isotp
 
 ## API、测试与兼容性
 
-[Scribble API 手册](isotp/scribblings/isotp.scrbl)是帧编解码、
+[Scribble API 手册](isotp-doc/scribblings/isotp.scrbl)是帧编解码、
 七种寻址模式、状态机返回值、流控和时间契约的权威来源；
 单帧示例在文档构建期间真实执行。[独立入门示例](isotp/examples/quickstart.rkt)
 不依赖 CAN 适配器。编解码器测试通过不等于完成实车/ECU 联调。

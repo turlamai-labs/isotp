@@ -59,7 +59,7 @@ A complete, executable single-frame round trip:
 
 Multi-frame transfers require a transport loop that feeds frames and FC
 responses at their scheduled timestamps. The package's
-@hyperlink["https://github.com/turinglambdaai/isotp/blob/main/isotp/test/isotp-test.rkt"]{loopback tests}
+@hyperlink["https://github.com/turinglambdaai/isotp/blob/main/isotp-test/isotp-test.rkt"]{loopback tests}
 exercise this behavior without bus hardware; frame parsing alone does not
 schedule or transport messages.
 

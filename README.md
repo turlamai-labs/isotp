@@ -39,7 +39,7 @@ raco pkg install isotp
 
 Start with a real, transport-free single-frame encode/decode round trip.
 Multi-frame transfer additionally requires a caller-driven bus loop, clock
-and flow-control handling; see the [full test loopback](isotp/test/isotp-test.rkt)
+and flow-control handling; see the [full test loopback](isotp-test/isotp-test.rkt)
 and the Scribble API for `start-tx`, `rx-frame` and timeouts.
 
 ```racket
@@ -64,7 +64,7 @@ Fixed 29-bit addressing (as used by emissions diagnostics, for example):
 (isotp-tx-id cfg #t)  ; => #x18db33f1
 ```
 
-See [the documentation](isotp/scribblings/isotp.scrbl) (or `raco docs isotp`) for the full
+See [the documentation](isotp-doc/scribblings/isotp.scrbl) (or `raco docs isotp`) for the full
 API, including the frame codec and both state machines.
 
 ## Format notes
@@ -87,7 +87,7 @@ API, including the frame codec and both state machines.
 
 ## API, tests and compatibility
 
-The [Scribble reference](isotp/scribblings/isotp.scrbl) is the authoritative
+The [Scribble reference](isotp-doc/scribblings/isotp.scrbl) is the authoritative
 description of the frame codec, seven address modes, state-machine returns,
 flow control and timing contracts. Its new single-frame example is evaluated
 as part of the document build. Run the

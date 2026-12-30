@@ -34,4 +34,7 @@ jobs:
       - name: Run transport-free documented quickstart
         run: racket isotp/examples/quickstart.rkt
       - name: Build Scribble API and verify dependencies
-        run: raco setup --check-pkg-deps -l isotp
+        run: raco setup --check-pkg-deps -l isotp isotp-doc
+      - name: Render the manual from isotp-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/isotp-doc-render" isotp-doc/scribblings/isotp.scrbl
