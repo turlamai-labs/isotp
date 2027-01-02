@@ -13,4 +13,4 @@
 (define pkg-authors '("turlamai"))
 (define license 'MIT)
 ;; Loading the scribblings as a "test" produces no tests and noise; skip it.
-(define test-omit-paths '("isotp/scribblings"))
+(define test-omit-paths '("isotp-doc"))
