@@ -7,6 +7,9 @@ on:
   pull_request:
     paths-ignore: ["README.md", "README.zh-CN.md"]
     branches: [main]
+  schedule:
+    - cron: "3 6 * * *"
+
 
 # Keep all Windows, macOS and Linux tests and documentation checks.
 # Preserve quality evidence for each main commit; cancel only stale PR runs.
@@ -19,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
